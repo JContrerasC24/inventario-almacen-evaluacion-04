@@ -1,0 +1,43 @@
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Running your collection...
+Generating run output...
+  └ C:\Users\Usuario 1\Documents\Codex\2026-12-04\anexo-d-entregables-por-sprint-y\outputs\inventario-almacen\evidencias\postman-recuperacion
+postman
+
+Resiliencia — normal
+
+Root Detalle normal
+
+  GET http://localhost:8080/api/movimientos/2/detalle [200 OK, 343 B, 275 ms]
+  Pass  HTTP 200
+  Pass  Movimiento conservado
+  Pass  Disponibilidad normal
+
+------------------------------------------------------------------------
+|                         |             executed |              failed |
+--------------------------+----------------------+----------------------
+|              iterations |                    1 |                   0 |
+--------------------------+----------------------+----------------------
+|                requests |                    1 |                   0 |
+--------------------------+----------------------+----------------------
+|            test-scripts |                    1 |                   0 |
+--------------------------+----------------------+----------------------
+|      prerequest-scripts |                    0 |                   0 |
+--------------------------+----------------------+----------------------
+|              assertions |                    3 |                   0 |
+------------------------------------------------------------------------
+| total run duration: 390 ms                                           |
+------------------------------------------------------------------------
+| total data received: 227 B (approx)                                  |
+------------------------------------------------------------------------
+| average response time: 275 ms [min: 275 ms, max: 275 ms, s.d.: 0 us] |
+------------------------------------------------------------------------
+
+√ Output generated
+  Folder: C:\Users\Usuario 1\Documents\Codex\2026-12-04\anexo-d-entregables-por-sprint-y\outputs\inventario-almacen\evidencias\postman-recuperacion
+    └ resiliencia-normal-2026-12-04-12-43-01.collection-run-summary.yaml
+    └ resiliencia-normal-2026-12-04-12-43-01.collection-run-executions.yaml
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
