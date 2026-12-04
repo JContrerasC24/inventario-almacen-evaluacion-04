@@ -1,0 +1,80 @@
+---
+kind: postman-cli-collection-run-executions
+schemaVersion: 1
+runId: e1e47356-7591-4a9f-a340-e5afaaa2e39e
+summaryFile: resiliencia-normal-2026-12-04-12-43-01.collection-run-summary.yaml
+collection:
+  id: fa8e0031-230e-4aad-ae4e-8e220fa95e82
+  name: Resiliencia — normal
+generatedAt: '2026-12-04T17:43:01.792Z'
+---
+iteration: 0
+cursorRef: a287fff2-ee47-477c-99b9-bbb6b761bcdd
+item:
+  id: 4ed99d5d-b70b-46c4-8065-0c83c87157a5
+  name: Detalle normal
+  folders:
+    - Detalle normal
+  fullName: Detalle normal
+  parent:
+    id: fa8e0031-230e-4aad-ae4e-8e220fa95e82
+    name: Resiliencia — normal
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '2'
+      - detalle
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 75280eb4-4fbb-45c5-b958-394dd5de6e47
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 11c4651c-53e2-4c50-8050-cae919a0e12a
+  code: 200
+  status: OK
+  responseTime: 275
+  responseSize: 227
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:43:02 GMT
+  body: '{"producto":{"disponible":true,"datos":{"id":3,"sku":"TEC-001","nombre":"Teclado mecánico","precio":125.5,"proveedorId":2}},"movimiento":{"id":2,"productoId":3,"tipo":"ENTRADA","cantidad":20,"motivo":"Ingreso de mercadería"}}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Movimiento conservado
+    status: passed
+  - name: Disponibilidad normal
+    status: passed
+errors: []
