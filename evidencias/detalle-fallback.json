@@ -1,0 +1,58 @@
+[
+  {
+    "producto": {
+      "disponible": false,
+      "productoId": 3,
+      "mensaje": "Información del producto temporalmente no disponible"
+    },
+    "movimiento": {
+      "id": 2,
+      "productoId": 3,
+      "tipo": "ENTRADA",
+      "cantidad": 20,
+      "motivo": "Ingreso de mercadería"
+    }
+  },
+  {
+    "producto": {
+      "disponible": false,
+      "productoId": 3,
+      "mensaje": "Información del producto temporalmente no disponible"
+    },
+    "movimiento": {
+      "id": 2,
+      "productoId": 3,
+      "tipo": "ENTRADA",
+      "cantidad": 20,
+      "motivo": "Ingreso de mercadería"
+    }
+  },
+  {
+    "producto": {
+      "disponible": false,
+      "productoId": 3,
+      "mensaje": "Información del producto temporalmente no disponible"
+    },
+    "movimiento": {
+      "id": 2,
+      "productoId": 3,
+      "tipo": "ENTRADA",
+      "cantidad": 20,
+      "motivo": "Ingreso de mercadería"
+    }
+  },
+  {
+    "producto": {
+      "disponible": false,
+      "productoId": 3,
+      "mensaje": "Información del producto temporalmente no disponible"
+    },
+    "movimiento": {
+      "id": 2,
+      "productoId": 3,
+      "tipo": "ENTRADA",
+      "cantidad": 20,
+      "motivo": "Ingreso de mercadería"
+    }
+  }
+]
