@@ -1,0 +1,654 @@
+kind: postman-cli-collection-run-summary
+schemaVersion: 1
+runId: e76255a5-fab4-4641-8918-1c18194b56cb
+state: failed
+generatedAt: '2026-12-04T17:30:39.628Z'
+files:
+  summary: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-30-36.collection-run-summary.yaml
+  executions: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-30-36.collection-run-executions.yaml
+meta:
+  collection:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    description: null
+  environment:
+    id: 552d6fb4-0105-403c-b41e-9b745abead5b
+    name: null
+  started: '2026-12-04T17:30:37.211Z'
+  completed: '2026-12-04T17:30:39.628Z'
+  durationMs: 2417
+environment:
+  cli:
+    version: 1.97.2
+    userAgent: Postman CLI/1.97.2
+    agent: codex
+  system:
+    os:
+      type: Windows_NT
+      platform: win32
+      arch: x64
+      release: 10.0.26200
+    hardware:
+      cpus: 20
+      totalMemory: 34032443392
+  isCI: false
+  ci: null
+  git: null
+stats:
+  iterations:
+    executed: 1
+    errors: 0
+  executedRequests:
+    executed: 24
+    errors: 0
+  prerequestScripts:
+    executed: 24
+    errors: 0
+  postresponseScripts:
+    executed: 24
+    errors: 0
+  tests:
+    executed: 37
+    failed: 37
+  timeStats:
+    responseAverage: 17.666666666666668
+    responseMin: 5
+    responseMax: 236
+    responseStandardDeviation: 45.744459288044446
+transfers:
+  responseTotal: 3415
+failures:
+  - at: assertion:0 in test-script
+    source:
+      name: Crear proveedores
+      id: eaec0b9b-3894-4f97-915a-42af9c82a462
+    cursor:
+      ref: b34d8b3d-4954-421b-b280-280ec8e28488
+      iteration: 0
+      position: 0
+      scriptId: d4b50698-cb63-407c-8c6f-e894e20f9f77
+    error:
+      name: AssertionError
+      message: expected response to have status code 201 but got 503
+      test: HTTP 201
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:1)
+  - at: assertion:1 in test-script
+    source:
+      name: Crear proveedores
+      id: eaec0b9b-3894-4f97-915a-42af9c82a462
+    cursor:
+      ref: b34d8b3d-4954-421b-b280-280ec8e28488
+      iteration: 0
+      position: 0
+      scriptId: d4b50698-cb63-407c-8c6f-e894e20f9f77
+    error:
+      name: AssertionError
+      message: expected undefined to be a number
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:1)
+  - at: assertion:0 in test-script
+    source:
+      name: Listar proveedores
+      id: 8e974706-9372-4c88-bfec-0cd50963fc95
+    cursor:
+      ref: d43eef46-af65-46e6-a8e2-e0a7af514a06
+      iteration: 0
+      position: 1
+      scriptId: 3cc2fc7f-83b1-49da-a293-60dda0a00c37
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:2)
+  - at: assertion:1 in test-script
+    source:
+      name: Listar proveedores
+      id: 8e974706-9372-4c88-bfec-0cd50963fc95
+    cursor:
+      ref: d43eef46-af65-46e6-a8e2-e0a7af514a06
+      iteration: 0
+      position: 1
+      scriptId: 3cc2fc7f-83b1-49da-a293-60dda0a00c37
+    error:
+      name: AssertionError
+      message: expected { …(5) } to be an array
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:2)
+  - at: assertion:0 in test-script
+    source:
+      name: Consultar proveedores
+      id: ffa47bae-35b2-4ff9-9a2a-aa0984a7c74a
+    cursor:
+      ref: 4f11b851-3464-4da4-a2db-d8efbd9585b9
+      iteration: 0
+      position: 2
+      scriptId: 93102f3f-e5e5-4ad9-8ff0-7c8ed7098c5c
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:3)
+  - at: assertion:1 in test-script
+    source:
+      name: Consultar proveedores
+      id: ffa47bae-35b2-4ff9-9a2a-aa0984a7c74a
+    cursor:
+      ref: 4f11b851-3464-4da4-a2db-d8efbd9585b9
+      iteration: 0
+      position: 2
+      scriptId: 93102f3f-e5e5-4ad9-8ff0-7c8ed7098c5c
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal +0
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:3)
+  - at: assertion:0 in test-script
+    source:
+      name: Actualizar proveedores
+      id: ec5951fd-072b-46a8-a888-b7dd60853523
+    cursor:
+      ref: 57baba12-8a12-4459-aa56-dc172b68c8ae
+      iteration: 0
+      position: 3
+      scriptId: 30537db8-14ca-4aec-9ce4-4b8e30018554
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:4)
+  - at: assertion:1 in test-script
+    source:
+      name: Actualizar proveedores
+      id: ec5951fd-072b-46a8-a888-b7dd60853523
+    cursor:
+      ref: 57baba12-8a12-4459-aa56-dc172b68c8ae
+      iteration: 0
+      position: 3
+      scriptId: 30537db8-14ca-4aec-9ce4-4b8e30018554
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal 'Registro actualizado'
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:4)
+  - at: assertion:0 in test-script
+    source:
+      name: Validación proveedores
+      id: 49962c99-771e-416c-a05a-03e94a0286fe
+    cursor:
+      ref: f252e40f-95df-4744-a6a2-bb804eca15de
+      iteration: 0
+      position: 4
+      scriptId: 6959976f-7b90-45a0-9413-d270aa85a3e3
+    error:
+      name: AssertionError
+      message: expected response to have status code 400 but got 503
+      test: HTTP 400
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:5)
+  - at: assertion:0 in test-script
+    source:
+      name: Crear productos
+      id: 5c4f77c8-733d-48df-97d6-23294fe214fa
+    cursor:
+      ref: a5a0632f-b205-486b-9b3b-5072383430ba
+      iteration: 0
+      position: 5
+      scriptId: 88c8b2a3-726e-43b5-8087-fb359b8cfefb
+    error:
+      name: AssertionError
+      message: expected response to have status code 201 but got 503
+      test: HTTP 201
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:6)
+  - at: assertion:1 in test-script
+    source:
+      name: Crear productos
+      id: 5c4f77c8-733d-48df-97d6-23294fe214fa
+    cursor:
+      ref: a5a0632f-b205-486b-9b3b-5072383430ba
+      iteration: 0
+      position: 5
+      scriptId: 88c8b2a3-726e-43b5-8087-fb359b8cfefb
+    error:
+      name: AssertionError
+      message: expected undefined to be a number
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:6)
+  - at: assertion:0 in test-script
+    source:
+      name: Listar productos
+      id: f77657a1-a408-455d-87eb-5096bf03e89b
+    cursor:
+      ref: 195f2fc1-7ec5-42a0-af1b-0a98bbd89ad4
+      iteration: 0
+      position: 6
+      scriptId: 3a273274-d75c-4765-a9cb-c8e312efe9b9
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:7)
+  - at: assertion:1 in test-script
+    source:
+      name: Listar productos
+      id: f77657a1-a408-455d-87eb-5096bf03e89b
+    cursor:
+      ref: 195f2fc1-7ec5-42a0-af1b-0a98bbd89ad4
+      iteration: 0
+      position: 6
+      scriptId: 3a273274-d75c-4765-a9cb-c8e312efe9b9
+    error:
+      name: AssertionError
+      message: expected { …(5) } to be an array
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:7)
+  - at: assertion:0 in test-script
+    source:
+      name: Consultar productos
+      id: fdc2450a-3cde-4737-b4e2-e47fb2cd3499
+    cursor:
+      ref: 005a6760-5fb6-41ad-ade8-12a945b9db1a
+      iteration: 0
+      position: 7
+      scriptId: a20a37fb-161b-457d-bd52-cb804c192463
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:8)
+  - at: assertion:1 in test-script
+    source:
+      name: Consultar productos
+      id: fdc2450a-3cde-4737-b4e2-e47fb2cd3499
+    cursor:
+      ref: 005a6760-5fb6-41ad-ade8-12a945b9db1a
+      iteration: 0
+      position: 7
+      scriptId: a20a37fb-161b-457d-bd52-cb804c192463
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal +0
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:8)
+  - at: assertion:0 in test-script
+    source:
+      name: Actualizar productos
+      id: 5c459881-8afc-4b47-a22d-ab720ed21ba2
+    cursor:
+      ref: 5553753e-0c1d-41f6-ad57-95e80515a6c0
+      iteration: 0
+      position: 8
+      scriptId: e2326d15-a9e7-4de9-9eaa-06c7c4cfed33
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:9)
+  - at: assertion:1 in test-script
+    source:
+      name: Actualizar productos
+      id: 5c459881-8afc-4b47-a22d-ab720ed21ba2
+    cursor:
+      ref: 5553753e-0c1d-41f6-ad57-95e80515a6c0
+      iteration: 0
+      position: 8
+      scriptId: e2326d15-a9e7-4de9-9eaa-06c7c4cfed33
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal 'Registro actualizado'
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:9)
+  - at: assertion:0 in test-script
+    source:
+      name: Validación productos
+      id: c5f22d1c-b91f-4188-a1a1-113612347334
+    cursor:
+      ref: 69b3ee24-7e53-48e9-9548-0ec2047010f0
+      iteration: 0
+      position: 9
+      scriptId: 2f713c6b-7b19-41ea-9583-98374410032a
+    error:
+      name: AssertionError
+      message: expected response to have status code 400 but got 503
+      test: HTTP 400
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:10)
+  - at: assertion:0 in test-script
+    source:
+      name: Crear movimientos
+      id: 339ebb98-daea-4679-a050-52a351e64920
+    cursor:
+      ref: b30a125f-c02f-4394-9cf0-9125226c8beb
+      iteration: 0
+      position: 10
+      scriptId: 39295cac-a4bf-4d7e-ace6-1ff13bb677e8
+    error:
+      name: AssertionError
+      message: expected response to have status code 201 but got 503
+      test: HTTP 201
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:11)
+  - at: assertion:1 in test-script
+    source:
+      name: Crear movimientos
+      id: 339ebb98-daea-4679-a050-52a351e64920
+    cursor:
+      ref: b30a125f-c02f-4394-9cf0-9125226c8beb
+      iteration: 0
+      position: 10
+      scriptId: 39295cac-a4bf-4d7e-ace6-1ff13bb677e8
+    error:
+      name: AssertionError
+      message: expected undefined to be a number
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:11)
+  - at: assertion:0 in test-script
+    source:
+      name: Listar movimientos
+      id: 1eb937d8-4e78-48e1-be78-6bb80930f205
+    cursor:
+      ref: ea70c8a9-5887-4cab-93ab-4dd6836b1be0
+      iteration: 0
+      position: 11
+      scriptId: 7f58d6e7-68a6-48c7-953b-89631c92d0e9
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:12)
+  - at: assertion:1 in test-script
+    source:
+      name: Listar movimientos
+      id: 1eb937d8-4e78-48e1-be78-6bb80930f205
+    cursor:
+      ref: ea70c8a9-5887-4cab-93ab-4dd6836b1be0
+      iteration: 0
+      position: 11
+      scriptId: 7f58d6e7-68a6-48c7-953b-89631c92d0e9
+    error:
+      name: AssertionError
+      message: expected { …(5) } to be an array
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:12)
+  - at: assertion:0 in test-script
+    source:
+      name: Consultar movimientos
+      id: 750289e1-9e0a-4fb7-9178-375fd144ed7b
+    cursor:
+      ref: e1939d28-ff68-4baa-9479-82a71f663c1f
+      iteration: 0
+      position: 12
+      scriptId: 448cc588-63d0-43fa-8a79-7f22d57d1f84
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:13)
+  - at: assertion:1 in test-script
+    source:
+      name: Consultar movimientos
+      id: 750289e1-9e0a-4fb7-9178-375fd144ed7b
+    cursor:
+      ref: e1939d28-ff68-4baa-9479-82a71f663c1f
+      iteration: 0
+      position: 12
+      scriptId: 448cc588-63d0-43fa-8a79-7f22d57d1f84
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal +0
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:13)
+  - at: assertion:0 in test-script
+    source:
+      name: Actualizar movimientos
+      id: 2614ec30-af2c-48b5-992d-0814829a9586
+    cursor:
+      ref: cd7d632c-f356-4a17-a182-d2bc24923ccd
+      iteration: 0
+      position: 13
+      scriptId: a45c5e16-5c7a-440c-8324-4e9c2ee177a8
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:14)
+  - at: assertion:1 in test-script
+    source:
+      name: Actualizar movimientos
+      id: 2614ec30-af2c-48b5-992d-0814829a9586
+    cursor:
+      ref: cd7d632c-f356-4a17-a182-d2bc24923ccd
+      iteration: 0
+      position: 13
+      scriptId: a45c5e16-5c7a-440c-8324-4e9c2ee177a8
+    error:
+      name: AssertionError
+      message: expected undefined to deeply equal 'Registro actualizado'
+      test: Contenido esperado
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:14)
+  - at: assertion:0 in test-script
+    source:
+      name: Validación movimientos
+      id: f90c9c78-95da-4bf8-a237-f1c5d62cbc17
+    cursor:
+      ref: 3deb6a63-3000-443c-a7a3-b45f85f4a05b
+      iteration: 0
+      position: 14
+      scriptId: 8135353c-333c-4099-8a2e-7ab4e6b5d41a
+    error:
+      name: AssertionError
+      message: expected response to have status code 400 but got 503
+      test: HTTP 400
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:15)
+  - at: assertion:0 in test-script
+    source:
+      name: SKU duplicado
+      id: 865ff588-7943-42a0-a5b8-153762008623
+    cursor:
+      ref: c0a62daa-378e-4e7b-9a93-32dab3fe5ba0
+      iteration: 0
+      position: 15
+      scriptId: c8fd1a5f-6868-4e2d-baf0-d6b4f03d75f1
+    error:
+      name: AssertionError
+      message: expected response to have status code 409 but got 503
+      test: HTTP 409
+      stack: |-
+        AssertionError: expected response to have status code 409 but got 503
+           at Object.eval sandbox-script.js:1:16)
+  - at: assertion:0 in test-script
+    source:
+      name: Detalle OpenFeign
+      id: 7c0a750d-e0b9-4e7d-9c82-e45439df0d20
+    cursor:
+      ref: 13443df1-8713-4bd7-88b1-230c1f5ee380
+      iteration: 0
+      position: 16
+      scriptId: 1a7196fd-fbf1-4d4b-9096-145d0c0d92a5
+    error:
+      name: AssertionError
+      message: expected response to have status code 200 but got 503
+      test: HTTP 200
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:17)
+  - at: assertion:1 in test-script
+    source:
+      name: Detalle OpenFeign
+      id: 7c0a750d-e0b9-4e7d-9c82-e45439df0d20
+    cursor:
+      ref: 13443df1-8713-4bd7-88b1-230c1f5ee380
+      iteration: 0
+      position: 16
+      scriptId: 1a7196fd-fbf1-4d4b-9096-145d0c0d92a5
+    error:
+      name: TypeError
+      message: Cannot read properties of undefined (reading 'disponible')
+      test: Contenido esperado
+      stack: |-
+        TypeError: Cannot read properties of undefined (reading 'disponible')
+           at Object.eval sandbox-script.js:2:17)
+  - at: assertion:0 in test-script
+    source:
+      name: No encontrado
+      id: dd128316-be1b-4a0d-8572-0b5cc31f19f3
+    cursor:
+      ref: 5ad8635a-bddd-4c04-8a65-cabe354a228e
+      iteration: 0
+      position: 17
+      scriptId: fb1c8bb0-62ef-4d21-a348-91a7a517473d
+    error:
+      name: AssertionError
+      message: expected response to have status code 404 but got 503
+      test: HTTP 404
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:18)
+  - at: assertion:0 in test-script
+    source:
+      name: Eliminar movimientos
+      id: c3fc9243-9a9a-47d0-835a-d6e9222cca14
+    cursor:
+      ref: b1532165-66c9-4192-8878-529fb8b61e32
+      iteration: 0
+      position: 18
+      scriptId: c316a229-5393-4be4-80a9-ee52cd333079
+    error:
+      name: AssertionError
+      message: expected response to have status code 204 but got 503
+      test: HTTP 204
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:19)
+  - at: assertion:0 in test-script
+    source:
+      name: Confirmar eliminación movimientos
+      id: b26b8146-8342-40d3-bb7a-9a3802810fba
+    cursor:
+      ref: 96a7c9c7-8bce-4479-8603-d381c5515c63
+      iteration: 0
+      position: 19
+      scriptId: 34e5d1c3-bc86-4fbe-9652-d6de1f64e95d
+    error:
+      name: AssertionError
+      message: expected response to have status code 404 but got 503
+      test: HTTP 404
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:20)
+  - at: assertion:0 in test-script
+    source:
+      name: Eliminar productos
+      id: d62f4390-caed-4d14-a19c-1c0db6c03125
+    cursor:
+      ref: 46bb5d30-8ef7-46f3-9ba2-5ae4d0337a40
+      iteration: 0
+      position: 20
+      scriptId: 6096491c-9d72-404a-8b69-be2d79d03232
+    error:
+      name: AssertionError
+      message: expected response to have status code 204 but got 503
+      test: HTTP 204
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:21)
+  - at: assertion:0 in test-script
+    source:
+      name: Confirmar eliminación productos
+      id: d69d8123-f3c8-47f9-8b25-a817ca98cb65
+    cursor:
+      ref: 881c9731-37c0-47be-aa97-9e75a424fb0b
+      iteration: 0
+      position: 21
+      scriptId: 200094f5-9b66-4ede-9dc2-6c2fd1daba56
+    error:
+      name: AssertionError
+      message: expected response to have status code 404 but got 503
+      test: HTTP 404
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:22)
+  - at: assertion:0 in test-script
+    source:
+      name: Eliminar proveedores
+      id: 041bea41-81c2-41ff-8221-5cdfbf402b84
+    cursor:
+      ref: 596be28d-3af7-4752-b86e-8e50747cec62
+      iteration: 0
+      position: 22
+      scriptId: 1a869ecb-e569-48bd-8370-b33460583948
+    error:
+      name: AssertionError
+      message: expected response to have status code 204 but got 503
+      test: HTTP 204
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:23)
+  - at: assertion:0 in test-script
+    source:
+      name: Confirmar eliminación proveedores
+      id: de058e28-63af-41b1-a232-c7b3977735c8
+    cursor:
+      ref: ca7d0e47-86a1-4ee1-9022-d309c20d2350
+      iteration: 0
+      position: 23
+      scriptId: 2d22ed2c-c9e3-4d74-98f5-bc091e45f57e
+    error:
+      name: AssertionError
+      message: expected response to have status code 404 but got 503
+      test: HTTP 404
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:24)
+executionsRecorded: 24
+simulation: null
