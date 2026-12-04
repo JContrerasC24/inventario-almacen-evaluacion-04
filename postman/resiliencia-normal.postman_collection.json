@@ -1,0 +1,38 @@
+{
+  "info": {
+    "name": "Resiliencia — normal",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "movimientoId",
+      "value": "2"
+    }
+  ],
+  "item": [
+    {
+      "name": "Detalle normal",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/movimientos/{{movimientoId}}/detalle"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Movimiento conservado\",()=>pm.expect(pm.response.json().movimiento.id).to.eql(Number(pm.variables.get(\"movimientoId\"))));",
+              "pm.test(\"Disponibilidad normal\",()=>pm.expect(pm.response.json().producto.disponible).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
