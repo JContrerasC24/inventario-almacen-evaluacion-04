@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+public record Input(@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Size(max=40) String sku,@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Size(max=120) String nombre,@jakarta.validation.constraints.NotNull @jakarta.validation.constraints.DecimalMin("0.0") java.math.BigDecimal precio,@jakarta.validation.constraints.NotNull @jakarta.validation.constraints.Positive Long proveedorId) {}
