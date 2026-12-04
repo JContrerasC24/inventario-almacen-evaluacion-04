@@ -1,0 +1,8 @@
+VERSION()
+8.4.13
+id	sku	nombre	precio	proveedor_id
+3	TEC-001	Teclado mec�nico	125.50	2
+id	ruc	nombre	email
+2	20123456789	Suministros de almac�n SAC	almacen@example.com
+id	producto_id	tipo	cantidad	motivo
+2	3	ENTRADA	20	Ingreso de mercader�a
