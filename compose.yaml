@@ -1,0 +1,77 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Defina MYSQL_ROOT_PASSWORD}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -p$$MYSQL_ROOT_PASSWORD"]
+      interval: 5s
+      timeout: 3s
+      retries: 40
+  eureka-server:
+    build:
+      context: .
+      args:
+        MODULE: eureka-server
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      EUREKA_URL: http://eureka-server:8761/eureka/
+    ports:
+      - "8761:8761"
+  api-gateway:
+    build:
+      context: .
+      args:
+        MODULE: api-gateway
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      EUREKA_URL: http://eureka-server:8761/eureka/
+    ports:
+      - "8080:8080"
+  producto-service:
+    build:
+      context: .
+      args:
+        MODULE: producto-service
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      EUREKA_URL: http://eureka-server:8761/eureka/
+      DB_URL: jdbc:mysql://mysql:3306/producto_db
+      DB_USER: inventario
+      DB_PASSWORD: inventario_local
+    depends_on:
+      mysql:
+        condition: service_healthy
+  proveedor-service:
+    build:
+      context: .
+      args:
+        MODULE: proveedor-service
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      EUREKA_URL: http://eureka-server:8761/eureka/
+      DB_URL: jdbc:mysql://mysql:3306/proveedor_db
+      DB_USER: inventario
+      DB_PASSWORD: inventario_local
+    depends_on:
+      mysql:
+        condition: service_healthy
+  movimiento-service:
+    build:
+      context: .
+      args:
+        MODULE: movimiento-service
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      EUREKA_URL: http://eureka-server:8761/eureka/
+      DB_URL: jdbc:mysql://mysql:3306/movimiento_db
+      DB_USER: inventario
+      DB_PASSWORD: inventario_local
+    depends_on:
+      mysql:
+        condition: service_healthy
+volumes:
+  mysql-data:
