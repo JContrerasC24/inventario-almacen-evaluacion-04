@@ -1,0 +1,63 @@
+
+DESARROLLO Y EVIDENCIAS — INVENTARIO DE ALMACÉN
+Estudiante: CONTRERAS CABRERA, JOSE ABRAHAM
+Caso 6. Producto, Proveedor y Movimiento.
+Fecha de verificación: 4 de diciembre de 2026 (America/Lima).
+1. Propósito y resultado
+Se implementó una arquitectura con tres microservicios Spring Boot y Maven, persistencia MySQL independiente, Eureka Server y API Gateway. La colección automatizada de Postman ejecutó 24 solicitudes y 37 aserciones sin fallos. Se verificaron la comunicación OpenFeign, el fallback ante una caída real del servicio Producto y la recuperación del Circuit Breaker.
+El funcionamiento comprobado corresponde al entorno local. El despliegue público está pendiente: no se dispone de una cuenta de alojamiento. Dockerfile y compose.yaml están preparados, pero no fueron ejecutados porque este equipo no tiene Docker. No se presenta la configuración como evidencia de un despliegue realizado.
+2. Arquitectura y organización del código
+Cliente web o Postman → api-gateway → servicios registrados en eureka-server.
+producto-service administra productos y utiliza producto_db; proveedor-service administra proveedores y utiliza proveedor_db; movimiento-service registra movimientos y utiliza movimiento_db. Cada módulo se compila como un JAR ejecutable independiente.
+El Gateway utiliza rutas lb://producto-service, lb://proveedor-service y lb://movimiento-service. Movimiento consulta Producto mediante un cliente OpenFeign con nombre lógico producto-service. El método de consulta está protegido con @CircuitBreaker y un fallback explícito.
+Los archivos principales de cada servicio son Application.java, Entity.java, Input.java, Output.java, Repo.java, Controller.java y Errors.java. Movimiento agrega ProductClient.java, DetailService.java y DetailController.java; el Gateway define sus rutas en Routes.java.
+Tecnologías: Java 17, Spring Boot 3.5.3, Spring Cloud 2025.0.0, Spring Data JPA, Hibernate, MySQL 8.4.13 y Resilience4j 2.2.0. La familia Boot/Cloud se eligió según la matriz oficial: https://spring.io/projects/spring-cloud/
+3. Parte A — microservicios, persistencia y validaciones
+Producto: id, sku único, nombre, precio no negativo y proveedorId positivo. Proveedor: id, ruc único de 11 dígitos, nombre y correo válido. Movimiento: id, productoId positivo, tipo ENTRADA o SALIDA, cantidad positiva y motivo.
+Input.java define DTO de entrada con Bean Validation. Output.java evita exponer directamente las entidades JPA. Los repositorios extienden JpaRepository. Las tablas se crean con sql/01-schema.sql; Hibernate usa ddl-auto=validate para comprobar el esquema sin modificarlo.
+Cada módulo contiene application.properties, application-dev.properties y application-prod.properties. En prod, las credenciales y la URL de MySQL se reciben por variables de entorno. Producto y Proveedor se ejecutaron con prod; Movimiento, Eureka y Gateway con dev.
+Puertos de referencia: Eureka 8761, Gateway 8080, Producto 8081, Proveedor 8082 y Movimiento 8083. Durante la prueba se usaron Producto 18081, Proveedor 18082 y MySQL 33317 porque los puertos habituales estaban ocupados. Esta adaptación se hizo con variables de entorno y no cambió las rutas del Gateway.
+Se comprobó la existencia de las tres bases en MySQL y se consultaron sus tablas. Tras reiniciar Producto, su registro permaneció disponible. Evidencia textual: persistencia-mysql.txt y detalle-recuperado.json.
+4. Partes B y C — Eureka y API Gateway
+El panel Eureka mostró PRODUCTO-SERVICE, PROVEEDOR-SERVICE y MOVIMIENTO-SERVICE en estado UP, además de API-GATEWAY. La captura conserva el estado real del panel, incluido el aviso de autopreservación de Eureka durante el arranque; la disponibilidad funcional se verificó también con solicitudes HTTP.
+Las rutas públicas son /api/productos, /api/proveedores y /api/movimientos. Cada recurso admite GET y POST en su ruta base, y GET, PUT y DELETE en /{id}. Las pruebas de negocio se enviaron a http://localhost:8080, nunca a los puertos internos.
+Códigos comprobados: 201 al crear, 200 al consultar y actualizar, 204 al eliminar, 400 para entradas inválidas, 404 para registros inexistentes y 409 para SKU duplicado. La colección conserva cuerpos, variables, orden de ejecución y aserciones reproducibles.
+5. Parte D — comunicación OpenFeign
+Operación: GET /api/movimientos/2/detalle. Movimiento recupera su registro local y consulta GET /api/productos/3 mediante ProductClient. La respuesta normal contiene el movimiento 2, productoId 3 y los datos del producto TEC-001, Teclado mecánico, precio 125.50. El indicador producto.disponible es true.
+La captura de Postman muestra la URL del Gateway, HTTP 200 y el cuerpo con ambos recursos. La colección automatizada también comprueba que el ID del producto retornado coincide con el creado durante la prueba.
+6. Parte E — Circuit Breaker, fallback y recuperación
+Se detuvo únicamente el proceso de Producto y se repitió la consulta de detalle. Movimiento permaneció activo y devolvió HTTP 200, sus datos locales y producto.disponible=false, productoId=3 y el mensaje “Información del producto temporalmente no disponible”. No se fabricaron los datos del servicio caído.
+Configuración: ventana de cuatro llamadas, mínimo dos llamadas, umbral de fallo del 50%, espera de diez segundos en OPEN y una llamada permitida en HALF_OPEN. Se observaron cuatro llamadas almacenadas, dos fallidas y dos rechazadas por el circuito abierto. /actuator/circuitbreakers confirmó state=OPEN.
+Se reinició Producto y se repitió la consulta. El detalle volvió a incluir sus datos y el circuito pasó a CLOSED. Se conservaron los JSON normal, fallback, circuito abierto, eventos y recuperación. Las capturas de Postman documentan tanto la respuesta normal como la alternativa.
+7. Pruebas funcionales y resultados
+Postman CLI 1.97.2 ejecutó la colección inventario.postman_collection.json el 4 de diciembre de 2026, a las 12:33, hora de Lima. Resultado: una iteración, 24 solicitudes, 37 aserciones, cero fallos y código de salida 0. Duración registrada: 4.8 segundos.
+La secuencia crea, lista, consulta, actualiza y valida cada recurso; comprueba SKU duplicado y un ID inexistente; consulta el detalle OpenFeign; elimina los registros de prueba y comprueba su ausencia. Los datos para las capturas se crearon después, separados de la colección.
+Se detectó y corrigió un conflicto de nombre de bean durante el arranque del Gateway. La primera ejecución HTTP se hizo antes de completar el arranque y registro de servicios y produjo respuestas 503. Se conserva como diagnóstico, separada de postman-final, que contiene la ejecución satisfactoria. La compilación Maven y las pruebas HTTP son comprobaciones diferentes; no se atribuyen pruebas unitarias inexistentes.
+Archivos de respaldo: compilacion.txt, postman-cli.txt, postman-final/*.yaml, detalle-normal.json, detalle-fallback.json, circuitbreaker.json, circuitbreaker-eventos.json y detalle-recuperado.json.
+8. Despliegue e instrucciones de ejecución
+Estado del despliegue público: PENDIENTE. Es necesario disponer de una cuenta o servidor que ejecute Java o contenedores y MySQL. No existe una URL pública verificada de esta entrega.
+Se entregan un Dockerfile multietapa y compose.yaml con MySQL 8.4, volumen persistente, inicialización SQL y los cinco módulos. Para iniciarlo en un equipo con Docker: definir MYSQL_ROOT_PASSWORD y ejecutar docker compose up --build -d. El Gateway se publica en 8080 y Eureka en 8761. Estos comandos están documentados, pero la ejecución de Compose no se verificó en este equipo.
+Para ejecución con Java: ejecutar el SQL, compilar con mvn clean package, configurar DB_URL, DB_USER y DB_PASSWORD e iniciar Eureka, los tres servicios y finalmente Gateway. Esperar el registro en Eureka y comprobar /actuator/health y los recursos por el Gateway. El README explica puertos, variables, cloud y prueba de caída/recuperación.
+La publicación futura deberá comprobar nuevamente CRUD, persistencia, OpenFeign y fallback desde la URL pública. Hasta realizar esa verificación, el requisito de despliegue no debe marcarse como completado.
+9. Entregables y alcance
+Se entrega el proyecto inventario-almacen con los cinco módulos Maven, SQL de las tres bases, colección Postman, README, Dockerfile, compose.yaml, interfaz web CRUD y carpeta de evidencias.
+El alcance funcional cubre los CRUD y la integración requeridos. Las relaciones se guardan por ID; el CRUD no valida la existencia remota de esos IDs. Los movimientos registran entradas y salidas, pero no calculan un saldo materializado ni bloquean salidas por falta de stock. La aplicación de evaluación no incluye autenticación.
+Conclusión: la arquitectura y las pruebas locales están verificadas. La entrega permanece incompleta respecto al despliegue público, que requiere una plataforma del titular y una comprobación posterior en ese entorno.
+10. Capturas del proyecto y de las pruebas
+Figura 1. Eureka: tres servicios de negocio registrados y Gateway.
+
+Figura 2. Interfaz de proveedores con persistencia real en MySQL.
+
+Figura 3. Interfaz de productos a través del Gateway.
+
+Figura 4. Detalle de movimiento con datos del producto mediante OpenFeign.
+
+Figura 5. Respuesta alternativa con Producto detenido.
+
+Figura 6. Postman: GET de productos mediante el Gateway, HTTP 200.
+
+Figura 7. Postman: detalle integrado con Producto disponible.
+
+Figura 8. Postman: HTTP 200 y fallback con Producto detenido.
+
+
