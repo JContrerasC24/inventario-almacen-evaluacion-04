@@ -1,0 +1,1712 @@
+---
+kind: postman-cli-collection-run-executions
+schemaVersion: 1
+runId: 81a4820c-7c60-49ae-8bb8-cdec0add6f7a
+summaryFile: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-33-00.collection-run-summary.yaml
+collection:
+  id: df367e42-76d0-4a03-ba76-361130fcc2e2
+  name: Inventario — CRUD y comunicación vía Gateway
+generatedAt: '2026-12-04T17:33:00.356Z'
+---
+iteration: 0
+cursorRef: 498692ac-e2c8-4e5a-a2ff-d41fa1425d8e
+item:
+  id: d22db2e3-421d-45e2-986d-c598bc4e9786
+  name: Crear proveedores
+  folders:
+    - Crear proveedores
+  fullName: Crear proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 6778152b-cd80-45f4-9d18-d570209774eb
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '87'
+      system: true
+  body:
+    mode: raw
+    raw: '{"ruc": "96405580638", "nombre": "Proveedor de prueba", "email": "almacen@example.com"}'
+response:
+  id: 65a4e138-70e8-4b35-b6a3-1cb5cf5a3ad5
+  code: 201
+  status: Created
+  responseTime: 1052
+  responseSize: 89
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Location
+      value: /api/proveedores/1
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:01 GMT
+  body: '{"id":1,"ruc":"96405580638","nombre":"Proveedor de prueba","email":"almacen@example.com"}'
+tests:
+  - name: HTTP 201
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 719f313e-5817-4e82-a650-f223adfd8560
+item:
+  id: c6c67f8b-fba7-4f84-ba71-58fc47dcc0e8
+  name: Listar proveedores
+  folders:
+    - Listar proveedores
+  fullName: Listar proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: c041ee4a-2c04-4c66-8610-efbab986c9cd
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 9684471e-184a-43c7-b302-fe2d56326d71
+  code: 200
+  status: OK
+  responseTime: 161
+  responseSize: 91
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:01 GMT
+  body: '[{"id":1,"ruc":"96405580638","nombre":"Proveedor de prueba","email":"almacen@example.com"}]'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 8feab6ff-0071-4043-8560-16a0652973e9
+item:
+  id: c169ba55-c86e-41ec-96ee-02fbe8d715a7
+  name: Consultar proveedores
+  folders:
+    - Consultar proveedores
+  fullName: Consultar proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 236a94ce-41f8-454f-80ff-8e7e1d6d7e35
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 3bbc0d5c-d364-4982-9379-cf04a586b4ed
+  code: 200
+  status: OK
+  responseTime: 21
+  responseSize: 89
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"id":1,"ruc":"96405580638","nombre":"Proveedor de prueba","email":"almacen@example.com"}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: c1a99937-a52e-443e-9167-9d6a107c84ee
+item:
+  id: cbeb9a23-9a65-4577-8576-847e1a4406df
+  name: Actualizar proveedores
+  folders:
+    - Actualizar proveedores
+  fullName: Actualizar proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: da754acd-52d4-4eb6-bce5-91b36fafaa5b
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '88'
+      system: true
+  body:
+    mode: raw
+    raw: '{"ruc": "96405580638", "nombre": "Registro actualizado", "email": "almacen@example.com"}'
+response:
+  id: 1bec3df7-d7f4-4efe-bf36-00492ee30e6a
+  code: 200
+  status: OK
+  responseTime: 28
+  responseSize: 90
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"id":1,"ruc":"96405580638","nombre":"Registro actualizado","email":"almacen@example.com"}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: eee0bf61-2dca-43fa-a307-2c791a6b371f
+item:
+  id: 3822ec90-00bc-48c1-852d-e2869e213ca4
+  name: Validación proveedores
+  folders:
+    - Validación proveedores
+  fullName: Validación proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 910cdd14-cff7-4c7d-9344-dcd953301bb7
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: 241b1ef4-16c2-4efc-954a-e83d46d8491a
+  code: 400
+  status: Bad Request
+  responseTime: 43
+  responseSize: 128
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"error":"Datos inválidos","campos":["nombre: no debe estar vacío","ruc: no debe estar vacío","email: no debe estar vacío"]}'
+tests:
+  - name: HTTP 400
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 6b1c051d-0cd9-4afa-a2e7-b47b033edfcb
+item:
+  id: 77d7c60f-3f9b-40f5-a7e8-3898b85c1ebc
+  name: Crear productos
+  folders:
+    - Crear productos
+  fullName: Crear productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 84242803-7996-4043-ae4a-46ddbba998ca
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '85'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405580638", "nombre": "Teclado", "precio": 45.5, "proveedorId": "1"}'
+response:
+  id: e5910930-f57f-4347-bbe0-5e480eb686a4
+  code: 201
+  status: Created
+  responseTime: 201
+  responseSize: 83
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Location
+      value: /api/productos/1
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"id":1,"sku":"SKU-1796405580638","nombre":"Teclado","precio":45.5,"proveedorId":1}'
+tests:
+  - name: HTTP 201
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 97af05e7-4cca-4c74-a8f9-8d14d7120a9a
+item:
+  id: d006ee26-4632-4067-8657-83b573618737
+  name: Listar productos
+  folders:
+    - Listar productos
+  fullName: Listar productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 51987fe3-9781-4da7-8d54-ba98c949a0fb
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 9217aa32-ad57-40ce-8703-984cc4bf3f1b
+  code: 200
+  status: OK
+  responseTime: 16
+  responseSize: 86
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '[{"id":1,"sku":"SKU-1796405580638","nombre":"Teclado","precio":45.50,"proveedorId":1}]'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: c9b7077f-9b2e-491a-b3a1-705c904dc9d2
+item:
+  id: 7d8c355a-d3ff-46e2-a5f4-c146e48b9b41
+  name: Consultar productos
+  folders:
+    - Consultar productos
+  fullName: Consultar productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 3483d9c4-183e-42e3-9b6c-903f18648b6d
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: b9a6d023-f9d6-4cd1-a9f7-1b437764fd73
+  code: 200
+  status: OK
+  responseTime: 33
+  responseSize: 84
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"id":1,"sku":"SKU-1796405580638","nombre":"Teclado","precio":45.50,"proveedorId":1}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 71b41248-5ef1-4974-b91f-c7393920eacc
+item:
+  id: 2909c7e7-e22d-4e3c-a12a-9aa5b531c192
+  name: Actualizar productos
+  folders:
+    - Actualizar productos
+  fullName: Actualizar productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: a8b3a2e9-0bd6-4c9c-8e79-33656b9feace
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '98'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405580638", "nombre": "Registro actualizado", "precio": 45.5, "proveedorId": "1"}'
+response:
+  id: 20adf8d3-1305-43dd-bbf2-2523c877c229
+  code: 200
+  status: OK
+  responseTime: 33
+  responseSize: 96
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:02 GMT
+  body: '{"id":1,"sku":"SKU-1796405580638","nombre":"Registro actualizado","precio":45.5,"proveedorId":1}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: e470797d-cdc6-466c-a026-625b4af45fef
+item:
+  id: f8ecad55-a8b2-4169-ac0f-5e4ef8bfa3fe
+  name: Validación productos
+  folders:
+    - Validación productos
+  fullName: Validación productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: c102a374-3d2d-47a5-844c-8b179fb311cb
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: 0522b94d-2066-4586-9b3c-7f922dedc829
+  code: 400
+  status: Bad Request
+  responseTime: 35
+  responseSize: 157
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:03 GMT
+  body: '{"error":"Datos inválidos","campos":["sku: no debe estar vacío","nombre: no debe estar vacío","precio: no debe ser nulo","proveedorId: no debe ser nulo"]}'
+tests:
+  - name: HTTP 400
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 77496b82-10a9-48ac-8db3-85f5a8953dcf
+item:
+  id: f735220a-1575-4fa8-9d31-1c693a44b59a
+  name: Crear movimientos
+  folders:
+    - Crear movimientos
+  fullName: Crear movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: c5e75cb3-f958-4349-a314-32e107c56923
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '82'
+      system: true
+  body:
+    mode: raw
+    raw: '{"productoId": "1", "tipo": "ENTRADA", "cantidad": 10, "motivo": "Compra inicial"}'
+response:
+  id: 1f3ec090-8327-4a42-b5eb-e10fc3d27222
+  code: 201
+  status: Created
+  responseTime: 424
+  responseSize: 80
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Location
+      value: /api/movimientos/1
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:03 GMT
+  body: '{"id":1,"productoId":1,"tipo":"ENTRADA","cantidad":10,"motivo":"Compra inicial"}'
+tests:
+  - name: HTTP 201
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: ae3426b8-1a1a-4817-918d-fab1f4db7701
+item:
+  id: 3e4aab55-9feb-4adc-b6f6-57e5662849e9
+  name: Listar movimientos
+  folders:
+    - Listar movimientos
+  fullName: Listar movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 3a1f0102-7c84-44f3-b9da-92d3247003cc
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 1f389df2-777a-4dc6-9086-49c4e4228cc8
+  code: 200
+  status: OK
+  responseTime: 206
+  responseSize: 82
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:03 GMT
+  body: '[{"id":1,"productoId":1,"tipo":"ENTRADA","cantidad":10,"motivo":"Compra inicial"}]'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 39c31e89-ac25-4c5a-8809-da8d8b881e5a
+item:
+  id: 3dcf2009-e415-41e9-9320-76cd8aa4fa74
+  name: Consultar movimientos
+  folders:
+    - Consultar movimientos
+  fullName: Consultar movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: e3b145fb-6989-4744-99b3-ad4d833bd359
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 6a615941-3fa6-43c7-a876-50a24c151af7
+  code: 200
+  status: OK
+  responseTime: 17
+  responseSize: 80
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:03 GMT
+  body: '{"id":1,"productoId":1,"tipo":"ENTRADA","cantidad":10,"motivo":"Compra inicial"}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: ff0c3da8-d3f4-4cf4-a39c-5782cbd5bdab
+item:
+  id: 2e5a9879-f7f8-497e-9644-4e1a7fcd9be7
+  name: Actualizar movimientos
+  folders:
+    - Actualizar movimientos
+  fullName: Actualizar movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 87979948-c85e-4b81-a682-c925af0225f6
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '88'
+      system: true
+  body:
+    mode: raw
+    raw: '{"productoId": "1", "tipo": "ENTRADA", "cantidad": 10, "motivo": "Registro actualizado"}'
+response:
+  id: 1369a7f0-b051-4114-bfa8-db685801fbe2
+  code: 200
+  status: OK
+  responseTime: 39
+  responseSize: 86
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"id":1,"productoId":1,"tipo":"ENTRADA","cantidad":10,"motivo":"Registro actualizado"}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 5e7df17b-2ecd-4e22-b6a3-3b1300d39bfb
+item:
+  id: 7419552e-0910-4877-a73c-383a3c8f2432
+  name: Validación movimientos
+  folders:
+    - Validación movimientos
+  fullName: Validación movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 1d462038-6763-45b8-9545-8b1f269bfd3b
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: d942e424-f806-48ba-9f49-59bd510c0c1c
+  code: 400
+  status: Bad Request
+  responseTime: 39
+  responseSize: 155
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"error":"Datos inválidos","campos":["tipo: no debe ser nulo","productoId: no debe ser nulo","motivo: no debe estar vacío","cantidad: no debe ser nulo"]}'
+tests:
+  - name: HTTP 400
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 633cb166-a489-4cd1-90d8-0582e2835925
+item:
+  id: 7f90f507-c448-405b-9fc3-97a2b7a8b18e
+  name: SKU duplicado
+  folders:
+    - SKU duplicado
+  fullName: SKU duplicado
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: cd33230b-86e2-4f81-9cac-2c6ca2acc24e
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '85'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405580638", "nombre": "Teclado", "precio": 45.5, "proveedorId": "1"}'
+response:
+  id: 4bdb2179-d309-4241-98bc-51ee61d1e810
+  code: 409
+  status: Conflict
+  responseTime: 70
+  responseSize: 74
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"error":"El registro infringe una restricción de integridad o unicidad"}'
+tests:
+  - name: HTTP 409
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 54445681-ccb2-4cfe-a090-114199104034
+item:
+  id: 0554fb99-8ef2-4f3f-b5ad-3b4f555d2e2f
+  name: Detalle OpenFeign
+  folders:
+    - Detalle OpenFeign
+  fullName: Detalle OpenFeign
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '1'
+      - detalle
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 7b59000d-4be6-4472-8314-24e5fb5451c9
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 183684f7-9a14-4ec5-8d92-51282b602745
+  code: 200
+  status: OK
+  responseTime: 154
+  responseSize: 237
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"producto":{"disponible":true,"datos":{"id":1,"sku":"SKU-1796405580638","nombre":"Registro actualizado","precio":45.5,"proveedorId":1}},"movimiento":{"id":1,"productoId":1,"tipo":"ENTRADA","cantidad":10,"motivo":"Registro actualizado"}}'
+tests:
+  - name: HTTP 200
+    status: passed
+  - name: Contenido esperado
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 7f904536-31af-4233-b0fd-b2dca4537224
+item:
+  id: 294e4965-486c-4ea0-b043-562ed9e9882c
+  name: No encontrado
+  folders:
+    - No encontrado
+  fullName: No encontrado
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '99999999'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: f8e71dc8-e0da-482d-920d-80a450ed427a
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 2a8f0821-fd74-4229-97c4-b3626ec9cd16
+  code: 404
+  status: Not Found
+  responseTime: 29
+  responseSize: 111
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"timestamp":"2026-12-04T17:33:04.722+00:00","status":404,"error":"Not Found","path":"/api/productos/99999999"}'
+tests:
+  - name: HTTP 404
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 7dd66c96-16ad-474e-8a32-39b620c3be54
+item:
+  id: 8dfef821-a170-4742-b12e-7b3534958521
+  name: Eliminar movimientos
+  folders:
+    - Eliminar movimientos
+  fullName: Eliminar movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: b309028e-145d-4695-acc1-fe2565c3a507
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: c89972ce-b7aa-46a7-b61e-c625a7f0fef4
+  code: 204
+  status: No Content
+  responseTime: 32
+  responseSize: null
+  headers:
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: ''
+tests:
+  - name: HTTP 204
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: e318915e-b0fd-4db8-8c4e-ac021e8723df
+item:
+  id: 4be83f9b-86cc-433c-b556-d29d8149fce0
+  name: Confirmar eliminación movimientos
+  folders:
+    - Confirmar eliminación movimientos
+  fullName: Confirmar eliminación movimientos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 78c38c9e-11f9-4c53-b685-b0b771ed9019
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 71a793d2-8218-41d1-9260-50fd94118792
+  code: 404
+  status: Not Found
+  responseTime: 48
+  responseSize: 106
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:04 GMT
+  body: '{"timestamp":"2026-12-04T17:33:04.979+00:00","status":404,"error":"Not Found","path":"/api/movimientos/1"}'
+tests:
+  - name: HTTP 404
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 23eaa8f7-c775-46a7-8eb5-433c54ab333a
+item:
+  id: 6b55dbe4-bb03-46a0-814a-097937df525f
+  name: Eliminar productos
+  folders:
+    - Eliminar productos
+  fullName: Eliminar productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 2648868c-5e7b-4f97-bc52-73e8770a9ea7
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: bc740a60-175c-4afc-8cc8-1633d9f31ad4
+  code: 204
+  status: No Content
+  responseTime: 19
+  responseSize: null
+  headers:
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:05 GMT
+  body: ''
+tests:
+  - name: HTTP 204
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: a626cacd-e7eb-463b-a1f8-ef69a2d3caac
+item:
+  id: 105410a4-fcd0-4235-a40b-a060d87672ed
+  name: Confirmar eliminación productos
+  folders:
+    - Confirmar eliminación productos
+  fullName: Confirmar eliminación productos
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: cd2d243d-1bdd-4151-aad9-6c7925e0bdfe
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 8a6cb34c-1344-4cf3-b67c-fbbb4689c88a
+  code: 404
+  status: Not Found
+  responseTime: 13
+  responseSize: 104
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:05 GMT
+  body: '{"timestamp":"2026-12-04T17:33:05.190+00:00","status":404,"error":"Not Found","path":"/api/productos/1"}'
+tests:
+  - name: HTTP 404
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: fe9cd0eb-6928-48cf-b371-87f4159c0820
+item:
+  id: a5d497d9-363d-4843-a60f-2a96092f358b
+  name: Eliminar proveedores
+  folders:
+    - Eliminar proveedores
+  fullName: Eliminar proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: f19c1236-b083-4d9e-b167-1e8fa3d0d29e
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 6a9714e2-819d-41c6-ba19-082ce10245e8
+  code: 204
+  status: No Content
+  responseTime: 40
+  responseSize: null
+  headers:
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:05 GMT
+  body: ''
+tests:
+  - name: HTTP 204
+    status: passed
+errors: []
+---
+iteration: 0
+cursorRef: 5c28d2fd-b36d-4a61-ba01-2796253c6535
+item:
+  id: 5d82d416-98d0-4377-abfb-3a983e7ff84c
+  name: Confirmar eliminación proveedores
+  folders:
+    - Confirmar eliminación proveedores
+  fullName: Confirmar eliminación proveedores
+  parent:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - '1'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 0e2bcb9c-5d92-4c17-b699-3401a3869840
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 97d44fd4-ee0f-4452-b2a9-d680d1c0d869
+  code: 404
+  status: Not Found
+  responseTime: 19
+  responseSize: 106
+  headers:
+    - key: transfer-encoding
+      value: chunked
+    - key: Content-Type
+      value: application/json
+    - key: Date
+      value: Fri, 04 Dec 2026 17:33:05 GMT
+  body: '{"timestamp":"2026-12-04T17:33:05.414+00:00","status":404,"error":"Not Found","path":"/api/proveedores/1"}'
+tests:
+  - name: HTTP 404
+    status: passed
+errors: []
