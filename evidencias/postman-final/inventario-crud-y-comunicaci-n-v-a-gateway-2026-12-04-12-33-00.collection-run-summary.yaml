@@ -1,0 +1,62 @@
+kind: postman-cli-collection-run-summary
+schemaVersion: 1
+runId: 81a4820c-7c60-49ae-8bb8-cdec0add6f7a
+state: completed
+generatedAt: '2026-12-04T17:33:05.462Z'
+files:
+  summary: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-33-00.collection-run-summary.yaml
+  executions: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-33-00.collection-run-executions.yaml
+meta:
+  collection:
+    id: df367e42-76d0-4a03-ba76-361130fcc2e2
+    name: Inventario — CRUD y comunicación vía Gateway
+    description: null
+  environment:
+    id: 96a35733-cf86-4bf5-a561-3478fd61602e
+    name: null
+  started: '2026-12-04T17:33:00.597Z'
+  completed: '2026-12-04T17:33:05.462Z'
+  durationMs: 4865
+environment:
+  cli:
+    version: 1.97.2
+    userAgent: Postman CLI/1.97.2
+    agent: codex
+  system:
+    os:
+      type: Windows_NT
+      platform: win32
+      arch: x64
+      release: 10.0.26200
+    hardware:
+      cpus: 20
+      totalMemory: 34032443392
+  isCI: false
+  ci: null
+  git: null
+stats:
+  iterations:
+    executed: 1
+    errors: 0
+  executedRequests:
+    executed: 24
+    errors: 0
+  prerequestScripts:
+    executed: 24
+    errors: 0
+  postresponseScripts:
+    executed: 24
+    errors: 0
+  tests:
+    executed: 37
+    failed: 0
+  timeStats:
+    responseAverage: 115.50000000000001
+    responseMin: 13
+    responseMax: 1052
+    responseStandardDeviation: 216.06441940618853
+transfers:
+  responseTotal: 2214
+failures: []
+executionsRecorded: 24
+simulation: null
