@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+@jakarta.persistence.Entity @jakarta.persistence.Table(name="proveedores") public class Entity { @jakarta.persistence.Id @jakarta.persistence.GeneratedValue(strategy=jakarta.persistence.GenerationType.IDENTITY) public Long id; @jakarta.persistence.Column(unique=true) public String ruc; public String nombre; public String email; public Entity(){} void apply(Input d){ruc=d.ruc();nombre=d.nombre();email=d.email();}}
