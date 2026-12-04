@@ -1,0 +1,19 @@
+{
+  "producto": {
+    "disponible": true,
+    "datos": {
+      "id": 3,
+      "sku": "TEC-001",
+      "nombre": "Teclado mecánico",
+      "precio": 125.5,
+      "proveedorId": 2
+    }
+  },
+  "movimiento": {
+    "id": 2,
+    "productoId": 3,
+    "tipo": "ENTRADA",
+    "cantidad": 20,
+    "motivo": "Ingreso de mercadería"
+  }
+}
