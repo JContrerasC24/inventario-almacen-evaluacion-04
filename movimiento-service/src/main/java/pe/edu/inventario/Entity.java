@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+@jakarta.persistence.Entity @jakarta.persistence.Table(name="movimientos") public class Entity { @jakarta.persistence.Id @jakarta.persistence.GeneratedValue(strategy=jakarta.persistence.GenerationType.IDENTITY) public Long id; public Long productoId; public String tipo; public Integer cantidad; public String motivo; public Entity(){} void apply(Input d){productoId=d.productoId();tipo=d.tipo();cantidad=d.cantidad();motivo=d.motivo();}}
