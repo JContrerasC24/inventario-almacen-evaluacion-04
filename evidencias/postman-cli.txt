@@ -1,0 +1,169 @@
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
+Running your collection...
+Generating run output...
+  └ C:\Users\Usuario 1\Documents\Codex\2026-12-04\anexo-d-entregables-por-sprint-y\outputs\inventario-almacen\evidencias\postman-final
+postman
+
+Inventario — CRUD y comunicación vía Gateway
+
+Root Crear proveedores
+
+  POST http://localhost:8080/api/proveedores [201 Created, 240 B, 1052 ms]
+  Pass  HTTP 201
+  Pass  Contenido esperado
+
+Root Listar proveedores
+
+  GET http://localhost:8080/api/proveedores [200 OK, 207 B, 161 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Consultar proveedores
+
+  GET http://localhost:8080/api/proveedores/1 [200 OK, 205 B, 21 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Actualizar proveedores
+
+  PUT http://localhost:8080/api/proveedores/1 [200 OK, 206 B, 28 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Validación proveedores
+
+  POST http://localhost:8080/api/proveedores [400 Bad Request, 253 B, 43 ms]
+  Pass  HTTP 400
+
+Root Crear productos
+
+  POST http://localhost:8080/api/productos [201 Created, 232 B, 201 ms]
+  Pass  HTTP 201
+  Pass  Contenido esperado
+
+Root Listar productos
+
+  GET http://localhost:8080/api/productos [200 OK, 202 B, 16 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Consultar productos
+
+  GET http://localhost:8080/api/productos/1 [200 OK, 200 B, 33 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Actualizar productos
+
+  PUT http://localhost:8080/api/productos/1 [200 OK, 212 B, 33 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Validación productos
+
+  POST http://localhost:8080/api/productos [400 Bad Request, 282 B, 35 ms]
+  Pass  HTTP 400
+
+Root Crear movimientos
+
+  POST http://localhost:8080/api/movimientos [201 Created, 231 B, 424 ms]
+  Pass  HTTP 201
+  Pass  Contenido esperado
+
+Root Listar movimientos
+
+  GET http://localhost:8080/api/movimientos [200 OK, 198 B, 206 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Consultar movimientos
+
+  GET http://localhost:8080/api/movimientos/1 [200 OK, 196 B, 17 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Actualizar movimientos
+
+  PUT http://localhost:8080/api/movimientos/1 [200 OK, 202 B, 39 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root Validación movimientos
+
+  POST http://localhost:8080/api/movimientos [400 Bad Request, 280 B, 39 ms]
+  Pass  HTTP 400
+
+Root SKU duplicado
+
+  POST http://localhost:8080/api/productos [409 Conflict, 196 B, 70 ms]
+  Pass  HTTP 409
+
+Root Detalle OpenFeign
+
+  GET http://localhost:8080/api/movimientos/1/detalle [200 OK, 353 B, 154 ms]
+  Pass  HTTP 200
+  Pass  Contenido esperado
+
+Root No encontrado
+
+  GET http://localhost:8080/api/productos/99999999 [404 Not Found, 234 B, 29 ms]
+  Pass  HTTP 404
+
+Root Eliminar movimientos
+
+  DELETE http://localhost:8080/api/movimientos/1 [204 No Content, 64 B, 32 ms]
+  Pass  HTTP 204
+
+Root Confirmar eliminación movimientos
+
+  GET http://localhost:8080/api/movimientos/1 [404 Not Found, 229 B, 48 ms]
+  Pass  HTTP 404
+
+Root Eliminar productos
+
+  DELETE http://localhost:8080/api/productos/1 [204 No Content, 64 B, 19 ms]
+  Pass  HTTP 204
+
+Root Confirmar eliminación productos
+
+  GET http://localhost:8080/api/productos/1 [404 Not Found, 227 B, 13 ms]
+  Pass  HTTP 404
+
+Root Eliminar proveedores
+
+  DELETE http://localhost:8080/api/proveedores/1 [204 No Content, 64 B, 40 ms]
+  Pass  HTTP 204
+
+Root Confirmar eliminación proveedores
+
+  GET http://localhost:8080/api/proveedores/1 [404 Not Found, 229 B, 19 ms]
+  Pass  HTTP 404
+
+--------------------------------------------------------------------------
+|                         |              executed |               failed |
+--------------------------+-----------------------+-----------------------
+|              iterations |                     1 |                    0 |
+--------------------------+-----------------------+-----------------------
+|                requests |                    24 |                    0 |
+--------------------------+-----------------------+-----------------------
+|            test-scripts |                    24 |                    0 |
+--------------------------+-----------------------+-----------------------
+|      prerequest-scripts |                    24 |                    0 |
+--------------------------+-----------------------+-----------------------
+|              assertions |                    37 |                    0 |
+--------------------------------------------------------------------------
+| total run duration: 4.8 s                                              |
+--------------------------------------------------------------------------
+| total data received: 2.16 KB (approx)                                  |
+--------------------------------------------------------------------------
+| average response time: 115 ms [min: 13 ms, max: 1052 ms, s.d.: 216 ms] |
+--------------------------------------------------------------------------
+
+√ Output generated
+  Folder: C:\Users\Usuario 1\Documents\Codex\2026-12-04\anexo-d-entregables-por-sprint-y\outputs\inventario-almacen\evidencias\postman-final
+    └ inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-33-00.collection-run-summary.yaml
+    └ inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-33-00.collection-run-executions.yaml
+Warning: Could not create log directory at C:\Users\Usuario 1\.postman\logs: EPERM: operation not permitted, mkdir 'C:\Users\Usuario 1\.postman'
