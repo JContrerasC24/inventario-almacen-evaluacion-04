@@ -1,0 +1,76 @@
+{
+  "circuitBreakerEvents": [
+    {
+      "circuitBreakerName": "producto",
+      "type": "SUCCESS",
+      "creationTime": "2026-12-04T12:33:04.610969200-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": 127,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "SUCCESS",
+      "creationTime": "2026-12-04T12:33:20.749940300-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": 9,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "SUCCESS",
+      "creationTime": "2026-12-04T12:33:39.542620800-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": 10,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "ERROR",
+      "creationTime": "2026-12-04T12:33:51.893026500-05:00[America/Lima]",
+      "errorMessage": "feign.RetryableException: Connect timed out executing GET http://producto-service/api/productos/3",
+      "durationInMs": 1514,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "ERROR",
+      "creationTime": "2026-12-04T12:33:53.462164300-05:00[America/Lima]",
+      "errorMessage": "feign.RetryableException: Connect timed out executing GET http://producto-service/api/productos/3",
+      "durationInMs": 1508,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "FAILURE_RATE_EXCEEDED",
+      "creationTime": "2026-12-04T12:33:53.463164700-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": null,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "STATE_TRANSITION",
+      "creationTime": "2026-12-04T12:33:53.466164900-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": null,
+      "stateTransition": "CLOSED_TO_OPEN"
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "NOT_PERMITTED",
+      "creationTime": "2026-12-04T12:33:53.482193300-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": null,
+      "stateTransition": null
+    },
+    {
+      "circuitBreakerName": "producto",
+      "type": "NOT_PERMITTED",
+      "creationTime": "2026-12-04T12:33:53.495712800-05:00[America/Lima]",
+      "errorMessage": null,
+      "durationInMs": null,
+      "stateTransition": null
+    }
+  ]
+}
