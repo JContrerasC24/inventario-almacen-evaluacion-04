@@ -1,0 +1,22 @@
+{
+  "proveedor": {
+    "id": 2,
+    "ruc": "20123456789",
+    "nombre": "Suministros de almacén SAC",
+    "email": "almacen@example.com"
+  },
+  "producto": {
+    "id": 3,
+    "sku": "TEC-001",
+    "nombre": "Teclado mecánico",
+    "precio": 125.5,
+    "proveedorId": 2
+  },
+  "movimiento": {
+    "id": 2,
+    "productoId": 3,
+    "tipo": "ENTRADA",
+    "cantidad": 20,
+    "motivo": "Ingreso de mercadería"
+  }
+}
