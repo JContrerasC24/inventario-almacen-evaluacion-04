@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+@jakarta.persistence.Entity @jakarta.persistence.Table(name="productos") public class Entity { @jakarta.persistence.Id @jakarta.persistence.GeneratedValue(strategy=jakarta.persistence.GenerationType.IDENTITY) public Long id; @jakarta.persistence.Column(unique=true) public String sku; public String nombre; public java.math.BigDecimal precio; public Long proveedorId; public Entity(){} void apply(Input d){sku=d.sku();nombre=d.nombre();precio=d.precio();proveedorId=d.proveedorId();}}
