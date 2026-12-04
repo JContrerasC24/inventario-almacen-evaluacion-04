@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+public record Input(@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Pattern(regexp="[0-9]{11}") String ruc,@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Size(max=120) String nombre,@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Email @jakarta.validation.constraints.Size(max=150) String email) {}
