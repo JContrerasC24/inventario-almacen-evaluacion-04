@@ -1,0 +1,16 @@
+{
+  "circuitBreakers": {
+    "producto": {
+      "failureRate": "50.0%",
+      "slowCallRate": "0.0%",
+      "failureRateThreshold": "50.0%",
+      "slowCallRateThreshold": "100.0%",
+      "bufferedCalls": 4,
+      "failedCalls": 2,
+      "slowCalls": 0,
+      "slowFailedCalls": 0,
+      "notPermittedCalls": 2,
+      "state": "OPEN"
+    }
+  }
+}
