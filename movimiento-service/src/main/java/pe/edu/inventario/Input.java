@@ -1,0 +1,2 @@
+package pe.edu.inventario;
+public record Input(@jakarta.validation.constraints.NotNull @jakarta.validation.constraints.Positive Long productoId,@jakarta.validation.constraints.NotNull @jakarta.validation.constraints.Pattern(regexp="ENTRADA|SALIDA") String tipo,@jakarta.validation.constraints.NotNull @jakarta.validation.constraints.Positive Integer cantidad,@jakarta.validation.constraints.NotBlank @jakarta.validation.constraints.Size(max=200) String motivo) {}
