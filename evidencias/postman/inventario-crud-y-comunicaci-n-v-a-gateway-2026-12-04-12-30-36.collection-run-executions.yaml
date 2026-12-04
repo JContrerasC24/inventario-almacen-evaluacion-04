@@ -1,0 +1,1966 @@
+---
+kind: postman-cli-collection-run-executions
+schemaVersion: 1
+runId: e76255a5-fab4-4641-8918-1c18194b56cb
+summaryFile: inventario-crud-y-comunicaci-n-v-a-gateway-2026-12-04-12-30-36.collection-run-summary.yaml
+collection:
+  id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+  name: Inventario — CRUD y comunicación vía Gateway
+generatedAt: '2026-12-04T17:30:37.022Z'
+---
+iteration: 0
+cursorRef: b34d8b3d-4954-421b-b280-280ec8e28488
+item:
+  id: eaec0b9b-3894-4f97-915a-42af9c82a462
+  name: Crear proveedores
+  folders:
+    - Crear proveedores
+  fullName: Crear proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 83c77b7e-92c9-4e5f-be12-a316813d0e83
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '87'
+      system: true
+  body:
+    mode: raw
+    raw: '{"ruc": "96405437250", "nombre": "Proveedor de prueba", "email": "almacen@example.com"}'
+response:
+  id: 48df63b6-5531-4e92-b6e3-8f481e6449bf
+  code: 503
+  status: Service Unavailable
+  responseTime: 236
+  responseSize: 139
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '139'
+  body: '{"timestamp":"2026-12-04T17:30:37.467+00:00","path":"/api/proveedores","status":503,"error":"Service Unavailable","requestId":"26f271f2-1"}'
+tests:
+  - name: HTTP 201
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 201
+      message: expected response to have status code 201 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:1)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to be a number
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:1)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: d43eef46-af65-46e6-a8e2-e0a7af514a06
+item:
+  id: 8e974706-9372-4c88-bfec-0cd50963fc95
+  name: Listar proveedores
+  folders:
+    - Listar proveedores
+  fullName: Listar proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 325154e4-f1d0-4864-b4f2-fb4da3ffc2d6
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: e0da3618-2af9-4df5-8420-64274eeecece
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 139
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '139'
+  body: '{"timestamp":"2026-12-04T17:30:37.617+00:00","path":"/api/proveedores","status":503,"error":"Service Unavailable","requestId":"26f271f2-2"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:2)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected { …(5) } to be an array
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:2)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 4f11b851-3464-4da4-a2db-d8efbd9585b9
+item:
+  id: ffa47bae-35b2-4ff9-9a2a-aa0984a7c74a
+  name: Consultar proveedores
+  folders:
+    - Consultar proveedores
+  fullName: Consultar proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 0f4ed469-8f92-4757-8bb2-924f00a94f2d
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 3f0626b7-e60d-49f1-a472-4a298b9e844b
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 144
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '144'
+  body: '{"timestamp":"2026-12-04T17:30:37.710+00:00","path":"/api/proveedores/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-3"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:3)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal +0
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:3)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 57baba12-8a12-4459-aa56-dc172b68c8ae
+item:
+  id: ec5951fd-072b-46a8-a888-b7dd60853523
+  name: Actualizar proveedores
+  folders:
+    - Actualizar proveedores
+  fullName: Actualizar proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 145130bb-1e0f-4a1b-ae2c-4e067b01702d
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '88'
+      system: true
+  body:
+    mode: raw
+    raw: '{"ruc": "96405437250", "nombre": "Registro actualizado", "email": "almacen@example.com"}'
+response:
+  id: 5a229fa2-d3a8-4ab3-a9f0-689d9eb3b522
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 144
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '144'
+  body: '{"timestamp":"2026-12-04T17:30:37.807+00:00","path":"/api/proveedores/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-4"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:4)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal 'Registro actualizado'
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:4)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: f252e40f-95df-4744-a6a2-bb804eca15de
+item:
+  id: 49962c99-771e-416c-a05a-03e94a0286fe
+  name: Validación proveedores
+  folders:
+    - Validación proveedores
+  fullName: Validación proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: d941c472-231e-4d13-8e5d-9b644831dcde
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: 939972fd-ab1c-48de-b7de-280410129195
+  code: 503
+  status: Service Unavailable
+  responseTime: 11
+  responseSize: 139
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '139'
+  body: '{"timestamp":"2026-12-04T17:30:37.887+00:00","path":"/api/proveedores","status":503,"error":"Service Unavailable","requestId":"26f271f2-5"}'
+tests:
+  - name: HTTP 400
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 400
+      message: expected response to have status code 400 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:5)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: a5a0632f-b205-486b-9b3b-5072383430ba
+item:
+  id: 5c4f77c8-733d-48df-97d6-23294fe214fa
+  name: Crear productos
+  folders:
+    - Crear productos
+  fullName: Crear productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 7e4ad047-c3c8-4c89-8374-60141bfc2500
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '88'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405437250", "nombre": "Teclado", "precio": 45.5, "proveedorId": "null"}'
+response:
+  id: d225ecf4-858b-42e3-bce5-ca27415da0f5
+  code: 503
+  status: Service Unavailable
+  responseTime: 20
+  responseSize: 137
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '137'
+  body: '{"timestamp":"2026-12-04T17:30:37.987+00:00","path":"/api/productos","status":503,"error":"Service Unavailable","requestId":"26f271f2-6"}'
+tests:
+  - name: HTTP 201
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 201
+      message: expected response to have status code 201 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:6)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to be a number
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:6)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 195f2fc1-7ec5-42a0-af1b-0a98bbd89ad4
+item:
+  id: f77657a1-a408-455d-87eb-5096bf03e89b
+  name: Listar productos
+  folders:
+    - Listar productos
+  fullName: Listar productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: fef5fcd7-418c-44e0-adf2-d681b1cb3126
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: db86e68f-8c05-4920-aee7-a09c56d0701e
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 137
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '137'
+  body: '{"timestamp":"2026-12-04T17:30:38.065+00:00","path":"/api/productos","status":503,"error":"Service Unavailable","requestId":"26f271f2-7"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:7)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected { …(5) } to be an array
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:7)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 005a6760-5fb6-41ad-ade8-12a945b9db1a
+item:
+  id: fdc2450a-3cde-4737-b4e2-e47fb2cd3499
+  name: Consultar productos
+  folders:
+    - Consultar productos
+  fullName: Consultar productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: c7c5cb25-d19f-4919-a5c8-6b4f61a3db33
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 8a38fabe-3248-4df0-9393-2d3132162a12
+  code: 503
+  status: Service Unavailable
+  responseTime: 5
+  responseSize: 142
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '142'
+  body: '{"timestamp":"2026-12-04T17:30:38.142+00:00","path":"/api/productos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-8"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:8)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal +0
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:8)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 5553753e-0c1d-41f6-ad57-95e80515a6c0
+item:
+  id: 5c459881-8afc-4b47-a22d-ab720ed21ba2
+  name: Actualizar productos
+  folders:
+    - Actualizar productos
+  fullName: Actualizar productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: fd0daf1d-5144-4d0b-97eb-c0e5681b09b5
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '101'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405437250", "nombre": "Registro actualizado", "precio": 45.5, "proveedorId": "null"}'
+response:
+  id: afc15e64-253a-4453-b15b-45bffab0c31c
+  code: 503
+  status: Service Unavailable
+  responseTime: 5
+  responseSize: 142
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '142'
+  body: '{"timestamp":"2026-12-04T17:30:38.235+00:00","path":"/api/productos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-9"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:9)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal 'Registro actualizado'
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:9)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 69b3ee24-7e53-48e9-9548-0ec2047010f0
+item:
+  id: c5f22d1c-b91f-4188-a1a1-113612347334
+  name: Validación productos
+  folders:
+    - Validación productos
+  fullName: Validación productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: b6da07f0-9818-4894-b2b7-8fd1891e961e
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: 5d001bd8-64cb-473f-bac8-5974fc2f1793
+  code: 503
+  status: Service Unavailable
+  responseTime: 5
+  responseSize: 138
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '138'
+  body: '{"timestamp":"2026-12-04T17:30:38.329+00:00","path":"/api/productos","status":503,"error":"Service Unavailable","requestId":"26f271f2-10"}'
+tests:
+  - name: HTTP 400
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 400
+      message: expected response to have status code 400 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:10)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: b30a125f-c02f-4394-9cf0-9125226c8beb
+item:
+  id: 339ebb98-daea-4679-a050-52a351e64920
+  name: Crear movimientos
+  folders:
+    - Crear movimientos
+  fullName: Crear movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 9ad0e4e2-d3ed-4973-912e-d734bafb7d28
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '85'
+      system: true
+  body:
+    mode: raw
+    raw: '{"productoId": "null", "tipo": "ENTRADA", "cantidad": 10, "motivo": "Compra inicial"}'
+response:
+  id: 6d1782ee-6173-4f59-b99a-1a0a3654c83d
+  code: 503
+  status: Service Unavailable
+  responseTime: 24
+  responseSize: 140
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '140'
+  body: '{"timestamp":"2026-12-04T17:30:38.444+00:00","path":"/api/movimientos","status":503,"error":"Service Unavailable","requestId":"26f271f2-11"}'
+tests:
+  - name: HTTP 201
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 201
+      message: expected response to have status code 201 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 201 but got 503
+           at Object.eval sandbox-script.js:1:11)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to be a number
+      stack: |-
+        AssertionError: expected undefined to be a number
+           at Object.eval sandbox-script.js:2:11)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: ea70c8a9-5887-4cab-93ab-4dd6836b1be0
+item:
+  id: 1eb937d8-4e78-48e1-be78-6bb80930f205
+  name: Listar movimientos
+  folders:
+    - Listar movimientos
+  fullName: Listar movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: e670a695-fd74-4901-8dd1-f128d69cc35a
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 01f8185b-1f96-48ba-a6c3-bd92e1182105
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 140
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '140'
+  body: '{"timestamp":"2026-12-04T17:30:38.532+00:00","path":"/api/movimientos","status":503,"error":"Service Unavailable","requestId":"26f271f2-12"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:12)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected { …(5) } to be an array
+      stack: |-
+        AssertionError: expected { …(5) } to be an array
+           at Object.eval sandbox-script.js:2:12)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: e1939d28-ff68-4baa-9479-82a71f663c1f
+item:
+  id: 750289e1-9e0a-4fb7-9178-375fd144ed7b
+  name: Consultar movimientos
+  folders:
+    - Consultar movimientos
+  fullName: Consultar movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 7f6587c7-b641-4bfb-b244-58599c44bdeb
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 5d3d1fa2-cd26-4aa6-be42-433f0bddb7d5
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:38.624+00:00","path":"/api/movimientos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-13"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:13)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal +0
+      stack: |-
+        AssertionError: expected undefined to deeply equal +0
+           at Object.eval sandbox-script.js:2:13)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: cd7d632c-f356-4a17-a182-d2bc24923ccd
+item:
+  id: 2614ec30-af2c-48b5-992d-0814829a9586
+  name: Actualizar movimientos
+  folders:
+    - Actualizar movimientos
+  fullName: Actualizar movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: PUT
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 8199135d-a1e7-49fd-8195-86c1992459bb
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '91'
+      system: true
+  body:
+    mode: raw
+    raw: '{"productoId": "null", "tipo": "ENTRADA", "cantidad": 10, "motivo": "Registro actualizado"}'
+response:
+  id: a3ddf926-d8fd-4fb4-b04e-69ef73d84474
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:38.718+00:00","path":"/api/movimientos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-14"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:14)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: AssertionError
+      index: 1
+      test: Contenido esperado
+      message: expected undefined to deeply equal 'Registro actualizado'
+      stack: |-
+        AssertionError: expected undefined to deeply equal 'Registro actualizado'
+           at Object.eval sandbox-script.js:2:14)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 3deb6a63-3000-443c-a7a3-b45f85f4a05b
+item:
+  id: f90c9c78-95da-4bf8-a237-f1c5d62cbc17
+  name: Validación movimientos
+  folders:
+    - Validación movimientos
+  fullName: Validación movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 9533d13b-b3b6-4363-865d-84abd665c9db
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '2'
+      system: true
+  body:
+    mode: raw
+    raw: '{}'
+response:
+  id: 124f6240-79dc-465e-b5cf-8ee23349428e
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 140
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '140'
+  body: '{"timestamp":"2026-12-04T17:30:38.811+00:00","path":"/api/movimientos","status":503,"error":"Service Unavailable","requestId":"26f271f2-15"}'
+tests:
+  - name: HTTP 400
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 400
+      message: expected response to have status code 400 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 400 but got 503
+           at Object.eval sandbox-script.js:1:15)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: c0a62daa-378e-4e7b-9a93-32dab3fe5ba0
+item:
+  id: 865ff588-7943-42a0-a5b8-153762008623
+  name: SKU duplicado
+  folders:
+    - SKU duplicado
+  fullName: SKU duplicado
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: POST
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 73a9fb93-d1a9-4e12-8017-848697026291
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+    - key: Content-Length
+      value: '88'
+      system: true
+  body:
+    mode: raw
+    raw: '{"sku": "SKU-1796405437250", "nombre": "Teclado", "precio": 45.5, "proveedorId": "null"}'
+response:
+  id: 15a9cb33-5c9e-4570-9ff3-4692187a0284
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 138
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '138'
+  body: '{"timestamp":"2026-12-04T17:30:38.903+00:00","path":"/api/productos","status":503,"error":"Service Unavailable","requestId":"26f271f2-16"}'
+tests:
+  - name: HTTP 409
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 409
+      message: expected response to have status code 409 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 409 but got 503
+           at Object.eval sandbox-script.js:1:16)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 13443df1-8713-4bd7-88b1-230c1f5ee380
+item:
+  id: 7c0a750d-e0b9-4e7d-9c82-e45439df0d20
+  name: Detalle OpenFeign
+  folders:
+    - Detalle OpenFeign
+  fullName: Detalle OpenFeign
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - 'null'
+      - detalle
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: d6781729-4484-45b3-ab6a-05cbcd4ac383
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 4864bfe5-04f1-47f2-9ffd-f36371352528
+  code: 503
+  status: Service Unavailable
+  responseTime: 9
+  responseSize: 153
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '153'
+  body: '{"timestamp":"2026-12-04T17:30:38.996+00:00","path":"/api/movimientos/null/detalle","status":503,"error":"Service Unavailable","requestId":"26f271f2-17"}'
+tests:
+  - name: HTTP 200
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 200
+      message: expected response to have status code 200 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 200 but got 503
+           at Object.eval sandbox-script.js:1:17)
+    status: failed
+  - name: Contenido esperado
+    error:
+      name: TypeError
+      index: 1
+      test: Contenido esperado
+      message: Cannot read properties of undefined (reading 'disponible')
+      stack: |-
+        TypeError: Cannot read properties of undefined (reading 'disponible')
+           at Object.eval sandbox-script.js:2:17)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 5ad8635a-bddd-4c04-8a65-cabe354a228e
+item:
+  id: dd128316-be1b-4a0d-8572-0b5cc31f19f3
+  name: No encontrado
+  folders:
+    - No encontrado
+  fullName: No encontrado
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - '99999999'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 13ff5cd3-30a5-47a2-b3df-0aabbfa5fc5f
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: b1b0717a-cdd9-49c3-979a-0534a84ebd27
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 147
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '147'
+  body: '{"timestamp":"2026-12-04T17:30:39.090+00:00","path":"/api/productos/99999999","status":503,"error":"Service Unavailable","requestId":"26f271f2-18"}'
+tests:
+  - name: HTTP 404
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 404
+      message: expected response to have status code 404 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:18)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: b1532165-66c9-4192-8878-529fb8b61e32
+item:
+  id: c3fc9243-9a9a-47d0-835a-d6e9222cca14
+  name: Eliminar movimientos
+  folders:
+    - Eliminar movimientos
+  fullName: Eliminar movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: dd099a88-ea23-4d72-b1c4-7186d7a71039
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 2c700ebe-04c2-41df-887e-f01288ca2aa2
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:39.184+00:00","path":"/api/movimientos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-19"}'
+tests:
+  - name: HTTP 204
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 204
+      message: expected response to have status code 204 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:19)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 96a7c9c7-8bce-4479-8603-d381c5515c63
+item:
+  id: b26b8146-8342-40d3-bb7a-9a3802810fba
+  name: Confirmar eliminación movimientos
+  folders:
+    - Confirmar eliminación movimientos
+  fullName: Confirmar eliminación movimientos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - movimientos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: d5e790fe-7203-4875-b84f-2569285ba052
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 251800c5-17c7-4ccd-bf3a-fd036d96898c
+  code: 503
+  status: Service Unavailable
+  responseTime: 5
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:39.257+00:00","path":"/api/movimientos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-20"}'
+tests:
+  - name: HTTP 404
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 404
+      message: expected response to have status code 404 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:20)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 46bb5d30-8ef7-46f3-9ba2-5ae4d0337a40
+item:
+  id: d62f4390-caed-4d14-a19c-1c0db6c03125
+  name: Eliminar productos
+  folders:
+    - Eliminar productos
+  fullName: Eliminar productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: bd081c02-fef3-4d0b-a22e-7d5433561d54
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: ef4edafd-98ea-4092-9310-ca18122ca3ea
+  code: 503
+  status: Service Unavailable
+  responseTime: 8
+  responseSize: 143
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '143'
+  body: '{"timestamp":"2026-12-04T17:30:39.338+00:00","path":"/api/productos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-21"}'
+tests:
+  - name: HTTP 204
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 204
+      message: expected response to have status code 204 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:21)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 881c9731-37c0-47be-aa97-9e75a424fb0b
+item:
+  id: d69d8123-f3c8-47f9-8b25-a817ca98cb65
+  name: Confirmar eliminación productos
+  folders:
+    - Confirmar eliminación productos
+  fullName: Confirmar eliminación productos
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - productos
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 1bb2ec95-7845-45c9-8b57-156e8fe8460c
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 8098224f-0159-483f-a5ec-a714bfc28575
+  code: 503
+  status: Service Unavailable
+  responseTime: 5
+  responseSize: 143
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '143'
+  body: '{"timestamp":"2026-12-04T17:30:39.431+00:00","path":"/api/productos/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-22"}'
+tests:
+  - name: HTTP 404
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 404
+      message: expected response to have status code 404 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:22)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: 596be28d-3af7-4752-b86e-8e50747cec62
+item:
+  id: 041bea41-81c2-41ff-8221-5cdfbf402b84
+  name: Eliminar proveedores
+  folders:
+    - Eliminar proveedores
+  fullName: Eliminar proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: DELETE
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 59494b89-cb72-4987-9245-a532f66a997c
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: aed3a284-cf12-4829-a425-8b7f2a1f8cfa
+  code: 503
+  status: Service Unavailable
+  responseTime: 7
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:39.510+00:00","path":"/api/proveedores/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-23"}'
+tests:
+  - name: HTTP 204
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 204
+      message: expected response to have status code 204 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 204 but got 503
+           at Object.eval sandbox-script.js:1:23)
+    status: failed
+errors: []
+---
+iteration: 0
+cursorRef: ca7d0e47-86a1-4ee1-9022-d309c20d2350
+item:
+  id: de058e28-63af-41b1-a232-c7b3977735c8
+  name: Confirmar eliminación proveedores
+  folders:
+    - Confirmar eliminación proveedores
+  fullName: Confirmar eliminación proveedores
+  parent:
+    id: 9d98f10e-a5ab-42ec-b71f-b2fbaa5c949e
+    name: Inventario — CRUD y comunicación vía Gateway
+    folders: []
+request:
+  method: GET
+  url:
+    protocol: http
+    port: '8080'
+    path:
+      - api
+      - proveedores
+      - 'null'
+    host:
+      - localhost
+    query: []
+    variable: []
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: User-Agent
+      value: PostmanRuntime/7.57.0
+      system: true
+    - key: Accept
+      value: '*/*'
+      system: true
+    - key: Cache-Control
+      value: no-cache
+      system: true
+    - key: Postman-Token
+      value: 58479ce4-c560-4485-bb03-fd51d5952f04
+      system: true
+    - key: Host
+      value: localhost:8080
+      system: true
+    - key: Accept-Encoding
+      value: gzip, deflate, br
+      system: true
+    - key: Connection
+      value: keep-alive
+      system: true
+response:
+  id: 95a41407-9eb1-4fd1-98db-d070fe3310c3
+  code: 503
+  status: Service Unavailable
+  responseTime: 6
+  responseSize: 145
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Content-Length
+      value: '145'
+  body: '{"timestamp":"2026-12-04T17:30:39.602+00:00","path":"/api/proveedores/null","status":503,"error":"Service Unavailable","requestId":"26f271f2-24"}'
+tests:
+  - name: HTTP 404
+    error:
+      name: AssertionError
+      index: 0
+      test: HTTP 404
+      message: expected response to have status code 404 but got 503
+      stack: |-
+        AssertionError: expected response to have status code 404 but got 503
+           at Object.eval sandbox-script.js:1:24)
+    status: failed
+errors: []
